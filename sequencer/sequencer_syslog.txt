@@ -1,0 +1,63 @@
+Jun 05 02:43:15 rpi sequencer[2508]: F10 start 1 @ 0.072314 on core 3
+Jun 05 02:43:15 rpi sequencer[2508]: F20 start 1 @ 10.109217 on core 3
+Jun 05 02:43:15 rpi sequencer[2508]: F10 start 2 @ 20.130620 on core 3
+Jun 05 02:43:15 rpi sequencer[2508]: F10 start 3 @ 40.193907 on core 3
+Jun 05 02:43:15 rpi sequencer[2508]: F20 start 2 @ 50.303828 on core 3
+Jun 05 02:43:15 rpi sequencer[2508]: F10 start 4 @ 60.346879 on core 3
+Jun 05 02:43:15 rpi sequencer[2508]: F10 start 5 @ 80.405351 on core 3
+Jun 05 02:43:15 rpi sequencer[2508]: F10 start 6 @ 100.429176 on core 3
+Jun 05 02:43:15 rpi sequencer[2508]: F20 start 3 @ 103.597614 on core 3
+Jun 05 02:43:15 rpi sequencer[2508]: F10 start 7 @ 120.453778 on core 3
+Jun 05 02:43:15 rpi sequencer[2508]: F10 start 8 @ 140.478936 on core 3
+Jun 05 02:43:15 rpi sequencer[2508]: F20 start 4 @ 150.501931 on core 3
+Jun 05 02:43:15 rpi sequencer[2508]: F10 start 9 @ 160.523242 on core 3
+Jun 05 02:43:15 rpi sequencer[2508]: F10 start 10 @ 180.545862 on core 3
+Jun 05 02:43:15 rpi sequencer[2508]: F10 start 11 @ 200.572891 on core 3
+Jun 05 02:43:15 rpi sequencer[2508]: F20 start 5 @ 203.748736 on core 3
+Jun 05 02:43:15 rpi sequencer[2508]: F10 start 12 @ 220.597586 on core 3
+Jun 05 02:43:15 rpi sequencer[2508]: F10 start 13 @ 240.618966 on core 3
+Jun 05 02:43:15 rpi sequencer[2508]: F20 start 6 @ 250.640646 on core 3
+Jun 05 02:43:15 rpi sequencer[2508]: F10 start 14 @ 260.661660 on core 3
+Jun 05 02:43:16 rpi sequencer[2508]: F10 start 15 @ 280.682652 on core 3
+Jun 05 02:47:52 rpi sequencer[2531]: F10 start 1 @ 0.034722 on core 3
+Jun 05 02:47:52 rpi sequencer[2531]: F10 complete 1 @ 9.455763, 1205 loops
+Jun 05 02:47:52 rpi sequencer[2531]: F20 start 1 @ 9.494578 on core 3
+Jun 05 02:47:52 rpi sequencer[2531]: F10 start 2 @ 20.069018 on core 3
+Jun 05 02:47:52 rpi sequencer[2531]: F10 complete 2 @ 29.235321, 1205 loops
+Jun 05 02:47:52 rpi sequencer[2531]: F20 complete 1 @ 37.625129, 2454 loops
+Jun 05 02:47:52 rpi sequencer[2531]: F10 start 3 @ 40.095778 on core 3
+Jun 05 02:47:52 rpi sequencer[2531]: F10 complete 3 @ 49.341247, 1205 loops
+Jun 05 02:47:52 rpi sequencer[2531]: F20 start 2 @ 50.120741 on core 3
+Jun 05 02:47:52 rpi sequencer[2531]: F10 start 4 @ 60.136519 on core 3
+Jun 05 02:47:52 rpi sequencer[2531]: F10 complete 4 @ 69.296840, 1205 loops
+Jun 05 02:47:52 rpi sequencer[2531]: F20 complete 2 @ 78.221978, 2454 loops
+Jun 05 02:47:52 rpi sequencer[2531]: F10 start 5 @ 80.161241 on core 3
+Jun 05 02:47:52 rpi sequencer[2531]: F10 complete 5 @ 89.323026, 1205 loops
+Jun 05 02:47:52 rpi sequencer[2531]: F10 start 6 @ 100.188075 on core 3
+Jun 05 02:47:52 rpi sequencer[2531]: F10 complete 6 @ 109.355100, 1205 loops
+Jun 05 02:47:52 rpi sequencer[2531]: F20 start 3 @ 109.370692 on core 3
+Jun 05 02:47:52 rpi sequencer[2531]: F10 start 7 @ 120.204205 on core 3
+Jun 05 02:47:52 rpi sequencer[2531]: F10 complete 7 @ 129.455878, 1205 loops
+Jun 05 02:47:52 rpi sequencer[2531]: F20 complete 3 @ 137.540818, 2454 loops
+Jun 05 02:47:52 rpi sequencer[2531]: F10 start 8 @ 140.226798 on core 3
+Jun 05 02:47:52 rpi sequencer[2531]: F10 complete 8 @ 149.384749, 1205 loops
+Jun 05 02:47:52 rpi sequencer[2531]: F20 start 4 @ 150.250057 on core 3
+Jun 05 02:47:52 rpi sequencer[2531]: F10 start 9 @ 160.265280 on core 3
+Jun 05 02:47:52 rpi sequencer[2531]: F10 complete 9 @ 169.420120, 1205 loops
+Jun 05 02:47:52 rpi sequencer[2531]: F20 complete 4 @ 178.334943, 2454 loops
+Jun 05 02:47:52 rpi sequencer[2531]: F10 start 10 @ 180.290410 on core 3
+Jun 05 02:47:52 rpi sequencer[2531]: F10 complete 10 @ 189.452842, 1205 loops
+Jun 05 02:47:52 rpi sequencer[2531]: F10 start 11 @ 200.315743 on core 3
+Jun 05 02:47:52 rpi sequencer[2531]: F10 complete 11 @ 209.475880, 1205 loops
+Jun 05 02:47:52 rpi sequencer[2531]: F20 start 5 @ 209.493435 on core 3
+Jun 05 02:47:52 rpi sequencer[2531]: F10 start 12 @ 220.331003 on core 3
+Jun 05 02:47:52 rpi sequencer[2531]: F10 complete 12 @ 229.485861, 1205 loops
+Jun 05 02:47:52 rpi sequencer[2531]: F20 complete 5 @ 237.583876, 2454 loops
+Jun 05 02:47:52 rpi sequencer[2531]: F10 start 13 @ 240.359615 on core 3
+Jun 05 02:47:52 rpi sequencer[2531]: F10 complete 13 @ 249.522177, 1205 loops
+Jun 05 02:47:52 rpi sequencer[2531]: F20 start 6 @ 250.384096 on core 3
+Jun 05 02:47:52 rpi sequencer[2531]: F10 start 14 @ 260.399930 on core 3
+Jun 05 02:47:52 rpi sequencer[2531]: F10 complete 14 @ 269.590862, 1205 loops
+Jun 05 02:47:52 rpi sequencer[2531]: F20 complete 6 @ 278.520685, 2454 loops
+Jun 05 02:47:52 rpi sequencer[2531]: F10 start 15 @ 280.424004 on core 3
+Jun 05 02:47:52 rpi sequencer[2531]: F10 complete 15 @ 289.581270, 1205 loops
